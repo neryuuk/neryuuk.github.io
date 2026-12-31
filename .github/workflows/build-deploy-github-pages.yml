@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   Build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -33,7 +33,7 @@ jobs:
         with:
           path: ${{ github.workspace }}/_site
   Deploy:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: Build
     if: ${{ github.event_name == 'push' }}
     environment:
