@@ -1,21 +1,15 @@
-FROM ruby:V_RUBY-alpine
-
-COPY --chown=0:0 Gemfile /usr/src/Gemfile
+FROM ruby:V_RUBY-alpine3.25
 
 WORKDIR /usr/src
+COPY --chown=0:0 Gemfile Gemfile
 
-RUN ["apk", "add", "--update", "build-base"]
-
-RUN ["gem", "update", "--system", "V_GEMS"]
-
-RUN ["gem", "install", "bundler", "--version", "V_BUNDLER"]
-
-RUN ["bundle", "install"]
+RUN apk add --no-cache build-base=0.5-r4 && \
+    gem update --system V_GEMS && \
+    gem install bundler --version V_BUNDLER && \
+    bundle install
 
 EXPOSE 4000
-
 EXPOSE 35729
-
-VOLUME ["/usr/src"]
+VOLUME "/usr/src"
 
 ENTRYPOINT ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--disable-disk-cache", "--future", "--livereload", "--safe", "--trace"]
