@@ -1,15 +1,5 @@
 [
   {
-    "title": "Deploy Jekyll to GitHub Pages",
-    "href": "https://github.com/neryuuk/neryuuk.github.io/actions/workflows/build-deploy-github-pages.yml",
-    "src": "https://img.shields.io/github/actions/workflow/status/neryuuk/neryuuk.github.io/build-deploy-github-pages.yml?logo=github&logoColor=FFFFFF&label=Build%20%26%20Deploy%20GitHub%20Pages&labelColor=333A41"
-  },
-  {
-    "title": "W3C Validation",
-    "href": "https://about.validator.nu",
-    "src": "https://img.shields.io/w3c-validation/default?targetUrl=https%3A%2F%2Fneryuuk.com%2F&logo=html5&logoColor=FFFFFF&label=HTML&labelColor=333A41"
-  },
-  {
     "title": "docker/ruby:4.0.10-alpine3.25",
     "href": "https://hub.docker.com/_/ruby/tags?name=4.0.10-alpine3.25",
     "src": "https://img.shields.io/badge/docker/ruby-4.0.10--alpine3.25-purple?logo=docker&logoColor=FFFFFF&labelColor=333A41"
