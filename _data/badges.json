@@ -10,14 +10,14 @@
     "src": "https://img.shields.io/w3c-validation/default?targetUrl=https%3A%2F%2Fneryuuk.com%2F&logo=html5&logoColor=FFFFFF&label=HTML&labelColor=333A41"
   },
   {
-    "title": "docker/ruby:4.0.2-alpine3.23",
-    "href": "https://hub.docker.com/_/ruby/tags?name=4.0.2-alpine3.23",
-    "src": "https://img.shields.io/badge/docker/ruby-4.0.2--alpine3.23-purple?logo=docker&logoColor=FFFFFF&labelColor=333A41"
+    "title": "docker/ruby:4.0.10-alpine3.25",
+    "href": "https://hub.docker.com/_/ruby/tags?name=4.0.10-alpine3.25",
+    "src": "https://img.shields.io/badge/docker/ruby-4.0.10--alpine3.25-purple?logo=docker&logoColor=FFFFFF&labelColor=333A41"
   },
   {
-    "title": "ruby-4.0.2",
-    "href": "https://www.ruby-lang.org/en/news/2026/03/16/ruby-4-0-2-released",
-    "src": "https://img.shields.io/badge/ruby-4.0.2-purple?logo=ruby&logoColor=FFFFFF&labelColor=333A41"
+    "title": "ruby-4.0.10",
+    "href": "https://www.ruby-lang.org/en/news/2026/11/18/ruby-4-0-10-released",
+    "src": "https://img.shields.io/badge/ruby-4.0.10-purple?logo=ruby&logoColor=FFFFFF&labelColor=333A41"
   },
   {
     "title": "jekyll-4.4.1",
